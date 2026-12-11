@@ -13,7 +13,7 @@ showHero: true
 heroStyle: "background"
 ---
 
-This is my personal blog — not related to or affiliated with any company activity. I
+This is my personal blog, not related to or affiliated with any company activity. I
 write, irregularly, about various technical topics that interest me, often as a personal
 challenge to learn new things.
 
